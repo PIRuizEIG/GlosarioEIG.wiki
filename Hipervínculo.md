@@ -6,5 +6,5 @@ Un hipervínculo o hiperenlace es un elemento de un documento electrónico que h
 Enlace que conecta un documento con otro.
 
 ***
-## Fuente
-[https://cursosinformatica.ucm.es/trial/word2/](url)
+## Referencia
+[Informática - UCM](https://cursosinformatica.ucm.es/trial/word2/)
