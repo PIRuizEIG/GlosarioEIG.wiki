@@ -1,9 +1,7 @@
-ID: 
 
+Asignatura : Lenguaje de marcas
+Término: HTML
 Definición: Es el lenguaje estándar para estructurar el contenido de  páginas web.
-
-Término: Lenguaje de marcas
-
 Explicación: Lenguaje estándar de marcado. 
 
 Ejemplo/imagen: 
