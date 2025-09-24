@@ -3,5 +3,4 @@ Definición: Es el lenguaje estándar para estructurar el contenido de  páginas
 Término: Lenguaje de marcas
 Explicación: Lenguaje estándar de marcado. 
 Ejemplo/imagen: 
-https://www.abrirllave.com/html/images/dos-parrafos-bloc-de-notas.gif
-
+<img width="737" height="462" alt="html-5-ejemplo-de-marcado" src="https://github.com/user-attachments/assets/34caa4aa-1625-47cf-a30c-da987a9a93dc" />
