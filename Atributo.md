@@ -11,3 +11,5 @@ Para la [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) *
 
 ### Referencia:
 > [Mozilla.org Attributes](https://developer.mozilla.org/es/docs/Web/HTML/Reference/Attributes)
+### Autor:
+[Pablo Illescas](https://github.com/PIRuizEIG)
