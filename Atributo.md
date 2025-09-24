@@ -1,11 +1,11 @@
-Valor adicional que permiten refinar el comportamiento de una Etiqueta. Suelen estar compuestos por un nombre y por un valor para ajustar el comportamiento.
+Valor adicional que permite refinar el comportamiento de una Etiqueta. Suelen estar compuestos por un nombre y por un valor para ajustar el comportamiento.
 ### Ejemplo:
-Para la [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) **img** 
+La [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) [**HTML**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/HTML) **img** muestra una imagen en una página web. Entre otros tiene 4 atributos comunes.
 ```bash
-  <img src="imagen.jpg" alt="Descripción de la imagen" width="300" height="200">
+  <img src="imagen.jpg" alt="Descripción de la imagen" width="256" height="256">
 ```
 * El atributo **src** contiene la dirección a la imagen a mostrar
-* El atributo **alt** es una descripción que se muestra cuando se pone el ratón sobre la imagen o la imagen no se pueda mostrar.
+* El atributo **alt** es una descripción que se muestra cuando se pone el ratón sobre la imagen o la imagen no se puede mostrar.
 * El atributo **width** es el ancho de la imagen
 * El atributo **height** es el alto de la imagen
 
