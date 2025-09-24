@@ -1,6 +1,6 @@
 Valor adicional que permiten refinar el comportamiento de una Etiqueta. Suelen estar compuestos por un nombre y por un valor para ajustar el comportamiento.
 ### Ejemplo:
-Para la **Etiqueta** **img** 
+Para la [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) **img** 
 ```bash
   <img src="imagen.jpg" alt="Descripción de la imagen" width="300" height="200">
 ```
