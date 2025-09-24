@@ -7,6 +7,6 @@ Es un sistema donde los contenidos se interconectan a través de enlaces, ya sea
 ## Referencias
 ### Fuente de la información
 (https://definicion.de/hipermedia/)
-### Imagen
+### Imagen de ejemplo
 ![googlesercontent.com](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYZ9xsfxrmwTdAu6-jO8yO6xf6H-q7oHD3EuUdfrzzjwl3-w7b5gPs3uyRzjoUReScfdospBRpxF5OdXkAds6ZlubAgzRZsW-ZVM3WXX0Img0wkLAMdtBsFj1rL28G8n3N8frPQbDvQM4/s1600/hipermedia2.png)
 
