@@ -4,5 +4,4 @@ Representa la base de toda la información del documento, y es el elemento padre
 [mozilla.org](https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/html)
 ### Imagen 
 ![apuntes.org](https://apuntes-daw.javiergutierrez.trade/lenguajes-de-marcas/ut1/LM01_files/Captura_de_pantalla_2015-09-25_a_las_11.58.33.png)
-### fuentes
 
