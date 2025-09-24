@@ -2,7 +2,7 @@
 Representa la base de toda la información del documento, y es el elemento padre de todos los demás elementos, los cuales descienden de él.
 ## Termino coloquial:
 Es el primer y principal contenedor de todos los documentos ,que deben estar dentro de el ,y solo puede existir un único elemento.
-## referencia:
+## Referencia:
 ### -Fuente  
 [mozilla.org](https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/html)
 ### -Imagen 
