@@ -1,4 +1,9 @@
+## Definición:
 Es una red de elementos enlazados entre sí que incluye textos, sonidos imágenes y otros recursos, formando documentos que mantienen una conexión lógica y a través de los cuales es posible navegar.
+
+##Coloquialismo:
+Es un sistema donde los contenidos se interconectan a través de enlaces, ya sean texto, imágenes, audio u otros, permitiendo una correcta navegación e interacción del usuario con la información.(Se forma de hipertexto y multimedia)
+
 ## Referencias
 ### Fuente
 [definicion.de](https://definicion.de/hipermedia/)
