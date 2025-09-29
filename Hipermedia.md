@@ -4,6 +4,9 @@ Es una red de elementos enlazados entre sí que incluye textos, sonidos imágene
 ## Explicación:
 Es un sistema donde los contenidos se interconectan a través de enlaces, ya sean texto, imágenes, audio u otros, permitiendo una correcta navegación e interacción del usuario con la información.(Se forma de hipertexto y multimedia)
 
+## Asignatura:
+
+
 ## Referencias:
 ### Fuente de la información
 (https://definicion.de/hipermedia/)
