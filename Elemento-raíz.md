@@ -1,7 +1,7 @@
 ## **1. Definición:**
 Representa la base de toda la información del documento, y es el elemento padre de todos los demás elementos, los cuales descienden de él.
 ## **2. Explicación:**
-Es el primer y principal contenedor de todos los documentos ,que deben estar dentro de el ,y solo puede existir un único elemento.´
+Es el primer y principal contenedor de todos los documentos ,que deben estar dentro de el ,y solo puede existir un único elemento.
 ## **3. Asignatura:**
 lenguaje de marcas.
 ## **4. Imagen:**
