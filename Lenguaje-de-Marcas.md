@@ -1,5 +1,8 @@
-1. Asignatura: Lenguaje de marcas.
-2. Definición: Sistema para codificar documentos utilizando etiquetas o marcas que definen su estructura y presentación, como HTML para las páginas web. 
+# 1. Asignatura:
+Lenguaje de marcas.
+
+# 2. Definición:
+Sistema para codificar documentos utilizando etiquetas o marcas que definen su estructura y presentación, como HTML para las páginas web. 
 3. Término: Lenguaje de marcas
 4. Explicación: Define la estructura de un texto y su forma de presentarlo.  A diferencia del lenguaje de programación, no ejecuta el código sino que sirve más a nivel visual  para separar el contenido. Ejemplo: los colores en una página web lo definen el lenguaje de marcas.
 5. Imagen: 
