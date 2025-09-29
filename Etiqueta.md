@@ -14,4 +14,4 @@ Lenguaje de Marcas
 [Etiqueta](https://developer.mozilla.org/es/docs/Web/HTML/Reference/Attributes)
 
 ## Asignación
-Samuel
+[Samuel](https://github.com/samucardoso21)
