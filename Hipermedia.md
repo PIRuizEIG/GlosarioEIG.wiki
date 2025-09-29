@@ -5,7 +5,7 @@ Es una red de elementos enlazados entre sí que incluye textos, sonidos imágene
 Es un sistema donde los contenidos se interconectan a través de enlaces, ya sean texto, imágenes, audio u otros, permitiendo una correcta navegación e interacción del usuario con la información.(Se forma de hipertexto y multimedia)
 
 ## Asignatura:
-
+Lenguaje de marcas y sistemas de gestión de información.
 
 ## Referencias:
 ### Fuente de la información
