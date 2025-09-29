@@ -11,7 +11,7 @@ Escribe aquí tu explicación coloquial
 Escribe aquí la asignatura a la que pertenece
 
 ## Imagen
-Inserta aquí tu imágen
+Inserta aquí tu imagen
 
 ## Fuente
 Enlaza aquí tu fuente
