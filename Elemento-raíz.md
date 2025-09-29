@@ -8,7 +8,7 @@ lenguaje de marcas.
 ![apuntes.org](https://apuntes-daw.javiergutierrez.trade/lenguajes-de-marcas/ut1/LM01_files/Captura_de_pantalla_2015-09-25_a_las_11.58.33.png)
 ## **5. Fuente:**  
 [mozilla.org](https://developer.mozilla.org/es/docs/Web/HTML/Reference/Elements/html)
-## **6. Asignación: **
+## **6. Asignación:**
 Kenji 
 
 
