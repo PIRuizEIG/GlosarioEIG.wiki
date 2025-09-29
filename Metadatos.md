@@ -1,6 +1,4 @@
 
-## Metadatos
-
 ## Definición
 Los metadatos son un conjunto de datos que describen el contenido informativo de un recurso, de archivos o de información de los mismos. Es decir, es información que describe otros datos. 
 
