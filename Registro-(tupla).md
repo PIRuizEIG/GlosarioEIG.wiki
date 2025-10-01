@@ -8,10 +8,10 @@ Es una colección ordenada de datos (atributos) que pertenecen a una misma entid
 Base de datos
 
 ## Imagen
-![text](https://bookdown.org/paranedagarcia/database/images/db-tupla.jpg)
+![Explicación](https://bookdown.org/paranedagarcia/database/images/db-tupla.jpg)
 
 ## Fuente
 https://es.wikipedia.org/wiki/Registro_(base_de_datos)
 
 ## Asignación
-Betsabé
+[Betsabé](https://github.com/Betsa21)
