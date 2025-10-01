@@ -10,7 +10,7 @@ Bases de datos
 ## Imagen
 ![Información](http://cdn.todamateria.com/imagenes/informacion-og.jpg)
 ## Fuente
-[Fuente](https://concepto.de/informacion/?utm_source=chatgpt.com)
+[Fuente.de.informacion](https://concepto.de/informacion/?utm_source=chatgpt.com)
 
 ## Asignación
 Kenji Ñaño Ricaldi
