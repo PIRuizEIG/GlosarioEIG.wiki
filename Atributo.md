@@ -12,6 +12,9 @@ La [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) [**HTM
 * El atributo **width** es el ancho de la imagen
 * El atributo **height** es el alto de la imagen
 
+## Imagen
+![](https://raw.githubusercontent.com/PIRuizEIG/GlosarioEIG/refs/heads/main/Imagenes/Atributo.png)
+
 ## Asignatura
 Lenguaje de Marcas
 
