@@ -4,11 +4,11 @@ Representación de una variable de una [**Base de Datos**](https://github.com/PI
 ## Explicación
 La unidad más básica de información de una base de datos. Los campos de una Tabla
 
-## Imagen
-![](https://raw.githubusercontent.com/PIRuizEIG/GlosarioEIG/refs/heads/main/Imagenes/Dato.png)
-
 ## Asignatura
 Bases de Datos
+
+## Imagen
+![](https://raw.githubusercontent.com/PIRuizEIG/GlosarioEIG/refs/heads/main/Imagenes/Dato.png)
 
 ## Fuente
 > [concepto.de Dato](https://concepto.de/dato/)
