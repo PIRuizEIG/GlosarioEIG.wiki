@@ -18,3 +18,7 @@ Bases de datos
 
 [Wikipedia](https://es.m.wikipedia.org/wiki/Modelo_entidad-relaci%C3%B3n)
 
+## Asignación
+
+Irene Rosas
+
