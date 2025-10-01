@@ -2,6 +2,7 @@
 Valor adicional que permite refinar el comportamiento de una [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta). Suelen estar compuestos por un nombre y por un valor para ajustar el comportamiento.
 
 ## Explicación
+Ejemplo:
 La [**Etiqueta**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/Etiqueta) [**HTML**](https://github.com/PIRuizEIG/GlosarioEIG/wiki/HTML) **img** muestra una imagen en una página web. Entre otros tiene 4 atributos comunes.
 ```bash
   <img src="imagen.jpg" alt="Descripción de la imagen" width="256" height="256">
