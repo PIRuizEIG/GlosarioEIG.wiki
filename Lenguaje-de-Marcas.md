@@ -11,8 +11,7 @@ Lenguaje de marcas.
 ![que-es-lenguaje-marca-800x450 width-640](https://github.com/user-attachments/assets/1e420e4e-af4b-4068-bccb-105d3ece92cd)
 
 ## Fuente
-https://universidadeuropea.com/blog/que-es-lenguaje-
-marca/#:~:text=en%20este%20art%C3%ADculo.-,Lenguaje%20de%20marca%2C%20%C2%BFqu%C3%A9%20es%20exactamente?,con%20el%20contenido%20del%20mismo)
+https://universidadeuropea.com/blog/que-es-lenguaje-marca/#:~:text=en%20este%20art%C3%ADculo.-,Lenguaje%20de%20marca%2C%20%C2%BFqu%C3%A9%20es%20exactamente?,con%20el%20contenido%20del%20mismo)
 
 ## Asignación
 Betsabé
