@@ -14,4 +14,4 @@ Lenguaje de marcas.
 https://universidadeuropea.com/blog/que-es-lenguaje-marca/#:~:text=en%20este%20art%C3%ADculo.-,Lenguaje%20de%20marca%2C%20%C2%BFqu%C3%A9%20es%20exactamente?,con%20el%20contenido%20del%20mismo)
 
 ## Asignación
-Betsabé
+[Betsabé](https://github.com/Betsa21)
