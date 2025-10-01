@@ -11,7 +11,6 @@ Base de datos.
 (https://www.oracle.com/es/database/what-is-database/)
 
 ## Imagen de referencia
-https://www.nubimed.com/wp-content/uploads/bases-de-datos-medicas.jpg
-
+![alt](https://www.nubimed.com/wp-content/uploads/bases-de-datos-medicas.jpg)
 ## Asignación
 Alejandro Sánchez
