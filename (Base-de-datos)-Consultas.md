@@ -8,7 +8,7 @@ Es una solicitud que se le hace a una base de datos para obtener la información
 Base de datos.
 
 ## Fuente de la información
-(https://www.ninjaone.com/es/it-hub/it-service-management/consulta-de-base-de-datos-que-es/#:~:text=Una%20consulta%20de%20base%20de%20datos%20puede%20definirse%20como%20una,o%20una%20consulta%20de%20acci%C3%B3n.)
+(https://www.ninjaone.com/es/it-hub/it-service-management/consulta-de-base-de-datos-que-es/#:~:text=Una%20consulta%20de%20base%20de%20datos%20puede%20definirse%20como%20una,o%20una%20consulta%20de%20acci%C3%B3n)
 
 ## Imagen de referencia
 ![googlesercontent.com](https://www.um.es/docencia/barzana/IMGPRACTICAS/OOunidad6_html_467a3bf1_1.png)
