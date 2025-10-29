@@ -8,6 +8,7 @@
 * [Estructura jerárquica]((Base-de-datos)-Estructura-jerárquica)
 * [Información]((Base-de-datos)-Información)
 * [Modelo entidad–relación (E–R)]((Base-de-datos)-Modelo-entidad–relación-(E–R))
+* [Líneas de cardinalidad]((Base-de-datos)-Líneas-de-cardinalidad)
 * [Registro (tupla)]((Base-de-datos)-Registro-(tupla))
 * [Relación]((Base-de-datos)-Relación)
 * [Sistema gestor de bases de datos (SGBD)]((Base-de-datos)-Sistema-gestor-de-bases-de-datos-(SGBD))
