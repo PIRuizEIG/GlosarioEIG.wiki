@@ -5,6 +5,7 @@
 * [Clave foránea]((Base-de-datos)-Clave-foránea)
 * [Clave Primaria]((Base-de-datos)-Clave-Primaria)
 * [Consultas]((Base-de-datos)-Consultas)
+* [CSV]((Base-de-datos)-CSV)
 * [Dato]((Base-de-datos)-Dato)
 * [Draw.io]((Base-de-datos)-Draw.io)
 * [Estructura jerárquica]((Base-de-datos)-Estructura-jerárquica)
