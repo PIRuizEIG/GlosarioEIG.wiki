@@ -2,6 +2,7 @@
 * [Atributo]((Base-de-datos)-Atributo)
 * [Base de datos]((Base-de-datos)-Base-de-Datos)
 * [Campo (atributo)]((Base-de-datos)-Campo-(atributo))
+* [Clave compuesta]((Base-de-datos)-Clave-compuesta)
 * [Clave foránea]((Base-de-datos)-Clave-foránea)
 * [Clave Primaria]((Base-de-datos)-Clave-Primaria)
 * [Consultas]((Base-de-datos)-Consultas)
