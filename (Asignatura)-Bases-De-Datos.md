@@ -7,6 +7,7 @@
 * [Dato]((Base-de-datos)-Dato)
 * [Draw.io]((Base-de-datos)-Draw.io)
 * [Estructura jerárquica]((Base-de-datos)-Estructura-jerárquica)
+* [Entidad]((Base-de-datos)-Entidad)
 * [Información]((Base-de-datos)-Información)
 * [Modelo entidad–relación (E–R)]((Base-de-datos)-Modelo-entidad–relación-(E–R))
 * [Líneas de cardinalidad]((Base-de-datos)-Líneas-de-cardinalidad)
