@@ -27,38 +27,30 @@
  <a href="(Base-de-datos)-Tabla">Tabla<a>
 </details>
 <details>
- <summary><strong><a href="(Asignatura)-Bases-De-Datos">Lenguaje de Marcas</strong></summary>
- <a href="(Base-de-datos)-Atributo">Atributo<a>
+ <summary><strong><a href="(Asignatura)-Lenguaje-de-Marcas">Lenguaje de Marcas</strong></summary>
+ <a href="(Lenguaje-de-Marcas)-Elemento-raíz">Elemento raíz<a>
  <br>
- <a href="(Base-de-datos)-Base-de-Datos">Base de datos<a>
+ <a href="(Lenguaje-de-Marcas)-Etiqueta">Etiqueta<a>
  <br>
- <a href="(Base-de-datos)-Campo-(atributo)">Campo (atributo)<a>
+ <a href="(Lenguaje-de-Marcas)-Hipermedia">Hipermedia<a>
  <br>
- <a href="(Base-de-datos)-Clave-foránea">Clave foránea<a>
+ <a href="(Lenguaje-de-Marcas)-Hipertexto">Hipertexto<a>
  <br>
- <a href="(Base-de-datos)-Clave-Primaria">Clave Primaria<a>
+ <a href="(Lenguaje-de-Marcas)-Hipervínculo">Hipervínculo<a>
+ <br>
+ <a href="(Lenguaje-de-Marcas)-HTML">HTML<a>
+ <br>
+ <a href="(Lenguaje-de-Marcas)-Lenguaje-de-Marcas">Lenguaje de Marcas<a>
+ <br>
+ <a href="(Lenguaje-de-Marcas)-Metadatos">Metadatos<a>
 </details>
 <details>
- <summary><strong><a href="(Asignatura)-Bases-De-Datos">Sistemas Informáticos</strong></summary>
+ <summary><strong><a href="(Asignatura)-Sistemas-Informáticos">Sistemas Informáticos</strong></summary>
  <a href="(Base-de-datos)-Atributo">Atributo<a>
  <br>
- <a href="(Base-de-datos)-Base-de-Datos">Base de datos<a>
- <br>
- <a href="(Base-de-datos)-Campo-(atributo)">Campo (atributo)<a>
- <br>
- <a href="(Base-de-datos)-Clave-foránea">Clave foránea<a>
- <br>
- <a href="(Base-de-datos)-Clave-Primaria">Clave Primaria<a>
 </details>
 <details>
- <summary><strong><a href="(Asignatura)-Bases-De-Datos">Entornos de Desarrollo</strong></summary>
+ <summary><strong><a href="(Asignatura)-Entornos-de-Desarrollo">Entornos de Desarrollo</strong></summary>
  <a href="(Base-de-datos)-Atributo">Atributo<a>
  <br>
- <a href="(Base-de-datos)-Base-de-Datos">Base de datos<a>
- <br>
- <a href="(Base-de-datos)-Campo-(atributo)">Campo (atributo)<a>
- <br>
- <a href="(Base-de-datos)-Clave-foránea">Clave foránea<a>
- <br>
- <a href="(Base-de-datos)-Clave-Primaria">Clave Primaria<a>
 </details>
