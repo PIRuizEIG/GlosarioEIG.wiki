@@ -5,7 +5,8 @@ la Identidad es la propiedad de una columna (generalmente la clave primaria) que
 ## Asignatura
 Bases de datos
 ## Imagen de referencia
-![https://www.ilerna.es](https://www.ilerna.es/blog/imagenes/2019/11/entidad-relacion-ejemplo2.jpg)
+<img width="830" height="500" alt="image" src="https://github.com/user-attachments/assets/3f1597c6-7c2c-4226-bacb-91379b5694c4" />
+
 ## Fuente 
 [LUCIDCHART_iDENTIDAD](https://www.lucidchart.com/pages/es/que-es-un-diagrama-entidad-relacion) 
 ## Asignación
