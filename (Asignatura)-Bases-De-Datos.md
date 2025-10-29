@@ -1,5 +1,4 @@
 # Bases de datos
-* [Atributo]((Base-de-datos)-Atributo)
 * [Base de datos]((Base-de-datos)-Base-de-Datos)
 * [Campo (atributo)]((Base-de-datos)-Campo-(atributo))
 * [Clave compuesta]((Base-de-datos)-Clave-compuesta)
