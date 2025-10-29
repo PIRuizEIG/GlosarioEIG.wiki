@@ -4,6 +4,7 @@
 * [Campo (atributo)]((Base-de-datos)-Campo-(atributo))
 * [Clave foránea]((Base-de-datos)-Clave-foránea)
 * [Clave Primaria]((Base-de-datos)-Clave-Primaria)
+* [Consultas]((Base-de-datos)-Consultas)
 * [Dato]((Base-de-datos)-Dato)
 * [Draw.io]((Base-de-datos)-Draw.io)
 * [Estructura jerárquica]((Base-de-datos)-Estructura-jerárquica)
