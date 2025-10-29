@@ -1,5 +1,5 @@
 # Cardinalidad
- 
+
 # Definición
 La cardinalidad es un concepto fundamental dentro del modelo Entidad–Relación (E-R), utilizado en el diseño conceptual de bases de datos. Su función principal es determinar y describir la cantidad de ocurrencias (o instancias) de una entidad que pueden estar asociadas con las ocurrencias de otra entidad mediante una relación específica. En otras palabras, la cardinalidad establece cuántos elementos de una entidad A pueden vincularse con elementos de una entidad B, y viceversa. 
 
