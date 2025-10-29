@@ -11,7 +11,7 @@ Base de datos.
 (https://www.lucidchart.com/pages/es/simbolos-de-diagramas-entidad-relacion)
 
 ## Imagen de referencia
-![googlesercontent.com](https://chatgpt.com/backend-api/estuary/content?id=file_00000000f2d86243845a14f19e025a39&ts=489367&p=fs&cid=1&sig=5b5c1ddc93738fc91bc9dd2fd09bd4c670de480ab5d5e494dd71fc87eabc45ba&v=0)
+![googlesercontent.com](https://sarreplec.caib.es/pluginfile.php/9827/mod_resource/content/2/BD03_CONT_R24_cardinalidad_entidades.jpg)
 
 ## Asignación
 Alejandro Sánchez
