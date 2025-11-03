@@ -7,11 +7,11 @@ Son elementos gráficos utilizados en los diagramas entidad-relación para repre
 ## Asignatura
 Base de datos.
 
-## Fuente de la información
-(https://www.lucidchart.com/pages/es/simbolos-de-diagramas-entidad-relacion)
-
 ## Imagen de referencia
 ![googlesercontent.com](https://sarreplec.caib.es/pluginfile.php/9827/mod_resource/content/2/BD03_CONT_R24_cardinalidad_entidades.jpg)
+
+## Fuente de la información
+(https://www.lucidchart.com/pages/es/simbolos-de-diagramas-entidad-relacion)
 
 ## Asignación
 Alejandro Sánchez
