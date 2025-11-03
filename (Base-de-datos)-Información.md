@@ -9,6 +9,7 @@ Bases de datos
 
 ## Imagen
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/23a32b41-4b95-47da-9d2b-d228cca030e2" />
+
 ## Fuente
 [Fuente.de.informacion](https://concepto.de/informacion/?utm_source=chatgpt.com)
 
