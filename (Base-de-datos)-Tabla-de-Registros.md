@@ -1,8 +1,8 @@
 ## Definición
-Las tablas de datos o tablas de registro de información son aquellos medios que sirven para organizar, clasificar y representar una información de manera ordenada y clara con la finalidad de facilitar la comprensión de los datos que se muestran
+Las tablas de datos o tablas de registro de información son aquellos medios que sirven para organizar, clasificar y representar una información de manera ordenada y clara con la finalidad de facilitar la comprensión de los datos que se muestran.
 
 ## Explicación
-Una tabla de registro es una tabla que sirve para organizar datos de una forma mas ordenada
+Una tabla de registro es una tabla que sirve para organizar datos de una forma mas ordenada.
 
 ## Asignatura
 Base de datos
