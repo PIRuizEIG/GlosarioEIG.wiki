@@ -1,8 +1,3 @@
-# [Indice](Indice)
-* [**Bases de datos**]((Asignatura)-Bases-De-Datos)
-* [**Lenguaje de Marcas**]((Asignatura)-Lenguaje-de-Marcas)
-* [**Sistemas Informáticos**]((Asignatura)-Sistemas-Informáticos)
-* [**Entornos de Desarrollo**]((Asignatura)-Entornos-de-Desarrollo)
 <details>
  <summary><strong><a href="(Asignatura)-Bases-De-Datos">Bases De Datos</strong></summary>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
