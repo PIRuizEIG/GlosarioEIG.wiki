@@ -7,10 +7,11 @@ Se trata de un almacén digital, donde se guardan de manera ordenada informació
 ## Asignatura
 Base de datos.
 
+## Imagen de referencia
+![alt](https://www.nubimed.com/wp-content/uploads/bases-de-datos-medicas.jpg)
+
 ## Fuente de la información
 (https://www.oracle.com/es/database/what-is-database/)
 
-## Imagen de referencia
-![alt](https://www.nubimed.com/wp-content/uploads/bases-de-datos-medicas.jpg)
 ## Asignación
 Alejandro Sánchez
