@@ -7,11 +7,11 @@ Es un tipo de archivo de texto que guarda datos organizados en forma de tabla, p
 ## Asignatura
 Base de datos.
 
-## Fuente de la información
-(https://www.lenovo.com/mx/es/glosario/csv/#:~:text=%C2%BFQu%C3%A9%20son%20los%20valores%20separados,entre%20diferentes%20aplicaciones%20de%20software.)
-
 ## Imagen de referencia
 ![googlesercontent.com](https://acf.geeknetic.es/imagenes/tutoriales/definiciones/2020/6/archivo-csv-qrdy.jpg)
+
+## Fuente de la información
+(https://www.lenovo.com/mx/es/glosario/csv/#:~:text=%C2%BFQu%C3%A9%20son%20los%20valores%20separados,entre%20diferentes%20aplicaciones%20de%20software.)
 
 ## Asignación
 Alejandro Sánchez
