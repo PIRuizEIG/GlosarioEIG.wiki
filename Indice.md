@@ -5,17 +5,35 @@
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Campo-(atributo)">Campo (atributo)<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Cardinalidad">Cardinalidad<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Clave-compuesta">Clave compuesta<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Clave-foránea">Clave foránea<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Clave-Primaria">Clave Primaria<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Consultas">Consultas<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-CSV">CSV<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Dato">Dato<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-DOCTYPE">DOCTYPE<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Draw.io">Draw.io<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Estructura-jerárquica">Estructura jerárquica<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Entidad">Entidad<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Información">Información<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Modelo-entidad–relación-(E–R)">Modelo entidad–relación (E–R)<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Modelo-relacional">Modelo relacional<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Líneas-de-cardinalidad">Líneas de cardinalidad<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Registro-(tupla)">Registro (tupla)<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -24,6 +42,8 @@
 <a href="(Base-de-datos)-Sistema-gestor-de-bases-de-datos-(SGBD)">Sistema gestor de bases de datos (SGBD)<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Tabla">Tabla<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Tabla-de-Registros">Tabla de Registros<a>
 </details>
 <details>
  <summary><strong><a href="(Asignatura)-Lenguaje-de-Marcas">Lenguaje de Marcas</strong></summary>
