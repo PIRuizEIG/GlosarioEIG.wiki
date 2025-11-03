@@ -23,9 +23,9 @@
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Draw.io">Draw.io<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="(Base-de-datos)-Estructura-jerárquica">Estructura jerárquica<a>
-<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Entidad">Entidad<a>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="(Base-de-datos)-Estructura-jerárquica">Estructura jerárquica<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="(Base-de-datos)-Información">Información<a>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
