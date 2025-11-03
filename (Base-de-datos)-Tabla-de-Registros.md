@@ -1,5 +1,3 @@
-## Tabla de Registros
-
 ## Definición
 Las tablas de datos o tablas de registro de información son aquellos medios que sirven para organizar, clasificar y representar una información de manera ordenada y clara con la finalidad de facilitar la comprensión de los datos que se muestran
 
